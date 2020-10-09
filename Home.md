@@ -8,4 +8,4 @@
 * Data
 * Results
 * Suite
-* Actions
+* [Actions](https://github.com/rajeshp7/gramenertest/wiki/Actions)
