@@ -67,6 +67,11 @@
 	Syntax: ExecuteSelectQuery NA TestData
 	Example: ExecuteSelectQuery NA count_detractors
 	count_detractors: variable to be defined in the test data. eg: count_detractors: 'det_count|select val from table' (variable to store output of the query| query)
+
+### Script - Execute a JavaScript or Jquery. Object property is not required, but test data is required.
+	Syntax: Script NA TestData
+	Example: Script NA script_test
+	script_test: variable to be defined in the test data. eg: script_test: 'window.setTimeout(arguments[arguments.length - 1], 5000);'
 	
 ### Text - Verify the text. Object property and test data are required.
 	Syntax: Text ObjProp TestData
