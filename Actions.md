@@ -12,7 +12,7 @@
 ### Click - Click on a button. To click, object property is required, but test data is not required.
 	Syntax: Click ObjProp NA
 	Example: Click Signin-button
-	Signin_button is an example variable, should be define in test objects file. eg: Signin_button: '#signin'
+	Signin_button is an example variable, should be defined in test objects file. eg: Signin_button: '#signin'
 	
 ### Close - Close Browser. To close a browser. Object property and test data are not required.
 	Syntax: Close NA NA
@@ -68,13 +68,13 @@
 	Example: ExecuteSelectQuery NA count_detractors
 	count_detractors: variable to be defined in the test data. eg: count_detractors: 'det_count|select val from table' (variable to store output of the query| query)
 	
-### VerifyText - Verify text. Object property and test data are required.
-	Syntax: VerifyText ObjProp TestData
-	Example: VerifyText Home-breadcrumb breadcrumb
+### Text - Verify the text. Object property and test data are required.
+	Syntax: Text ObjProp TestData
+	Example: Text Home-breadcrumb breadcrumb
 	Home-breadcrumb: variable to be defined in the object repository. eg: breadcrumb: "//*[@class='breadcrumb_text']/ol/li[1]/span"
 	breadcrumb: variable to be defined in the test data. eg: breadcrumb: 'Survey : 123'
 	
-### Wait - Wait to execute next command. Object property is not required, but test data is required.
+### Wait - Wait to execute the next command. Object property is not required, but test data is required.
 	Syntax: Wait NA TestData
 	Example: Wait NA wait_seconds
 	wait_seconds: variable to be defined in the test data. eg: wait_seconds: 30
