@@ -30,16 +30,16 @@
 	Home-view_filter_path: variable to be defined in the object repository. eg: view_filter_path: '#view_selectpicker'
 	view_filter_options: variable to be defined in the test data. eg: view_filter_options: [Respondent, Account] (list of values)
 	
-### ExecuteExpression - Execute expressions like addition, substraction, multiplication and division. Object property is not required, but test data is required.
+### Expression - Execute expressions like addition, subtraction, multiplication and division. Object property is not required, but test data is required.
 	Syntax: ExecuteExpression NA TestData
 	Example: ExecuteExpression NA promoter_val
 	promoter_val: variable to be defined in the test data. eg: promoter_val: promoter_val|div|res_count,count_res (variable to store the output | expression | varaible1, variable 2)
-	
-### ExecuteSelectQuery - Execute a select query on a database. Object property is not required, but test data is required.
-	Syntax: ExecuteSelectQuery NA TestData
-	Example: ExecuteSelectQuery NA count_detractors
-	count_detractors: variable to be defined in the test data. eg: count_detractors: 'det_count|select val from table' (variable to store output of the query| query)
-		
+
+### Hover - Hover on to a web element. Object property is required, but test data is not required.
+	Syntax: Hover ObjProp NA
+	Example: Hover Login-password NA
+	Login-password: variable to be defined in the object repository. eg: password: 'heijmskd'
+
 ### Input - Input text in a text box. Object property and test data are required.
 	Syntax: Input ObjProp TestData
 	Example: Input Login-username username
@@ -62,6 +62,11 @@
 	Example: Select Home-view_filter_path view_filter
 	Home-view_filter_path: variable to be defined in the object repository. eg: view_filter_path: '#view_selectpicker'
 	view_filter: variable tp be defined in the test data. eg: view_filter: value|2. (selectby | selectvalue. selectby - index, text, value. selectvalue - value to be selected in the dropdown)
+
+### SelectQuery - Execute a select query on a database. Object property is not required, but test data is required.
+	Syntax: ExecuteSelectQuery NA TestData
+	Example: ExecuteSelectQuery NA count_detractors
+	count_detractors: variable to be defined in the test data. eg: count_detractors: 'det_count|select val from table' (variable to store output of the query| query)
 	
 ### VerifyText - Verify text. Object property and test data are required.
 	Syntax: VerifyText ObjProp TestData
