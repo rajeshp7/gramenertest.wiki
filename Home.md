@@ -1,11 +1,11 @@
 # GramenerTest
 
 
-* Setup
+* [Setup](https://github.com/rajeshp7/gramenertest/wiki/Setup)
 * Run
-* Test Cases
-* Test Objects
-* Test Data
-* Test Results
-* Test Suite
+* Scripts
+* Object Repository
+* Data
+* Results
+* Suite
 * Actions
