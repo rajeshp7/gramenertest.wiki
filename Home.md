@@ -3,7 +3,7 @@
 
 * [Setup](https://github.com/rajeshp7/gramenertest/wiki/Setup)
 * Run
-* Scripts
+* [Scripts](https://github.com/rajeshp7/gramenertest/wiki/Scripts)
 * Object Repository
 * Data
 * Results
