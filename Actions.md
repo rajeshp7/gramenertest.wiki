@@ -31,9 +31,10 @@
 	view_filter_options: variable to be defined in the test data. eg: view_filter_options: [Respondent, Account] (list of values)
 	
 ### Expression - Execute expressions like addition, subtraction, multiplication and division. Object property is not required, but test data is required.
-	Syntax: ExecuteExpression NA TestData
-	Example: ExecuteExpression NA promoter_val
+	Syntax: Expression NA TestData
+	Example: Expression NA promoter_val
 	promoter_val: variable to be defined in the test data. eg: promoter_val: promoter_val|div|res_count,count_res (variable to store the output | expression | varaible1, variable 2)
+
 
 ### Hover - Hover on to a web element. Object property is required, but test data is not required.
 	Syntax: Hover ObjProp NA
