@@ -12,7 +12,7 @@
 ### Click - Click on a button. To click, object property is required, but test data is not required.
 	Syntax: Click ObjProp NA
 	Example: Click Signin-button
-	Signin_button is an example variable, should be defined in test objects file. eg: Signin_button: '#signin'
+	Signin_button is an example variable, should be defined in the test objects file. eg: Signin_button: '#signin'
 	
 ### Close - Close Browser. To close a browser. Object property and test data are not required.
 	Syntax: Close NA NA
@@ -65,8 +65,8 @@
 	view_filter: variable tp be defined in the test data. eg: view_filter: value|2. (selectby | selectvalue. selectby - index, text, value. selectvalue - value to be selected in the dropdown)
 
 ### SelectQuery - Execute a select query on a database. Object property is not required, but test data is required.
-	Syntax: ExecuteSelectQuery NA TestData
-	Example: ExecuteSelectQuery NA count_detractors
+	Syntax: SelectQuery NA TestData
+	Example: SelectQuery NA count_detractors
 	count_detractors: variable to be defined in the test data. eg: count_detractors: 'det_count|select val from table' (variable to store output of the query| query)
 
 ### Script - Execute a JavaScript or Jquery. Object property is not required, but test data is required.
