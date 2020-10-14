@@ -1,26 +1,36 @@
-# """
-# execution_mode(mandatory) :
-#   1 - will tell the script to execute all the test scripts(.yaml) files         available under test scripts folder.
-#   2 - test scripts execution is based on the test suite defined. Controlled execution where you can define what to execute and what not to.
+ """
+ execution_mode(mandatory) :
+   1 - will tell the script to execute all the test scripts(.yaml) files available under test scripts folder.
+   2 - test scripts execution is based on the test suite defined. Controlled execution where you can define what to execute and what not to.
 
-# browser(mandatory):
-#   browser name(eg. chrome) : launch specific browser to execute the test cases.
-#   browsers list([chrome, firefox]): launch all browsers mentioned in the list parallelly to execute the test cases
+ browser(mandatory):
+   browser name(eg. chrome): launch a specific browser to execute the test cases.
+   browsers list([chrome, firefox]): launch all browsers mentioned in the list parallelly to execute the test cases
 
-# loader_class(optional): If the loader class name is specified, the script will wait till the page loading is completed. If not specified, explicit waits should be added to the test script.
+ loader_class(optional): If the loader class name is specified, the script will wait till the page loading is completed. If not specified, explicit waits should be added to the test script.
 
-# db_details(optional): Database server and credentials to execute queries.
+ db_details(optional): Database server and credentials to execute queries.
 
-# All optional parameters should be specified as NA
-# """
+ All optional parameters should be specified as NA
+ """
 
 execution_mode: 2
-# browser: [chrome, firefox]
+
+"""browser: [chrome, firefox]"""
+
 browser: chrome
+
 loader_class: loading
+
 db_details:
+
   database: mssql
+
   db_server: XXXXXX
+
   db_name: XXXXXXXX
+
   db_user: XXXXX
+
   db_password: XXXXX
+
