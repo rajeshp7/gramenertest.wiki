@@ -10,3 +10,4 @@
     - objects: object_repo.yaml should be created under this folder. All object properties of the application must be added to this file
     - results: Test execution results will be created under this folder
     - suite: test_suite.yaml should be created under this folder
+6. Create config.yaml file(file details available in wiki)
