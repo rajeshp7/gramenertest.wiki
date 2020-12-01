@@ -62,7 +62,7 @@
 	Syntax: Select ObjProp TestData
 	Example: Select Home-view_filter_path view_filter
 	Home-view_filter_path: variable to be defined in the object repository. eg: view_filter_path: '#view_selectpicker'
-	view_filter: variable tp be defined in the test data. eg: view_filter: value|2. (selectby | selectvalue. selectby - index, text, value. selectvalue - value to be selected in the dropdown)
+	view_filter: variable to be defined in the test data. eg: view_filter: value|2. (selectby | selectvalue. selectby - index, text, value. selectvalue - value to be selected in the dropdown)
 
 ### SelectQuery - Execute a select query on a database. Object property is not required, but test data is required.
 	Syntax: SelectQuery NA TestData
@@ -84,3 +84,10 @@
 	Syntax: Wait NA TestData
 	Example: Wait NA wait_seconds
 	wait_seconds: variable to be defined in the test data. eg: wait_seconds: 30
+
+### Attribute - Verify the presence of element/no data image. Object property and test data are required.
+	Syntax: Attribute ObjProp TestData
+	Example: Attribute login-zapr_image zapr_no_data
+	login-zapr_image: variable to be defined in the object repository. eg: zapr_image: '//*[@id="tgchart"]/img'
+	zapr_no_data: variable to be defined in the test data. eg: zapr_no_data: src|https://prism-uat.startv.com/assets/img/zapr_err.png
+    In Test Data: attribute of the element|value of the attribute
